@@ -24,7 +24,7 @@
         plugin = goda-nix.lib.buildGodaPlugin pkgs {
           src = ./.;
           version = "0.1.0";
-          vendorHash = "sha256-n6A5Ci+4zJaF9MFmnbd+2xMDaGzCmwbHoOOcvlhLmag=";
+          vendorHash = "sha256-bDC15aedcSyDqR/2TnRvi4fJ81uQX6m3JRN0WV4vHqo=";
         };
 
         dictionary = pkgs.fetchurl {
